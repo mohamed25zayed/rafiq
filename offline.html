@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang=\"ar\" dir=\"rtl\">
+<head>
+    <meta charset=\"UTF-8\">
+    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no\">
+    <title>لا يوجد اتصال بالإنترنت</title>
+    <script src=\"https://cdn.tailwindcss.com\"></script>
+    <link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css\" />
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body class=\"bg-gray-100 flex justify-center items-center h-screen w-screen\">
+    <div class=\"bg-white p-8 rounded-[32px] text-center shadow-lg max-w-xs mx-auto border border-gray-100\">
+        <div class=\"w-24 h-24 bg-gray-50 rounded-full flex items-center justify-center mx-auto mb-6\">
+            <i class=\"fa-solid fa-wifi text-4xl text-gray-400 relative\">
+                <div class=\"absolute inset-0 flex items-center justify-center\"><div class=\"w-full h-1 bg-gray-50 rotate-45 border border-white\"></div></div>
+            </i>
+        </div>
+        <h2 class=\"text-2xl font-black text-gray-900 mb-2\">أنت غير متصل</h2>
+        <p class=\"text-sm font-bold text-gray-500 mb-8\">يرجى التحقق من اتصالك بالإنترنت للعودة إلى مجتمع رفيقي.</p>
+        <button onclick=\"window.location.reload()\" class=\"w-full bg-brand-500 text-white font-extrabold py-4 rounded-xl shadow-md hover:bg-brand-600 active:scale-95 transition-all\">إعادة المحاولة</button>
+    </div>
+</body>
+</html>
